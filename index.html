@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>整体師のもみほぐし 侍</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <nav>
+    <span class="nav-logo">整体師のもみほぐし　侍</span>
+    <ul class="nav-links">
+      <li><a href="#about">サロンについて</a></li>
+      <li><a href="#menu">メニュー</a></li>
+      <li><a href="#flow">ご来店の流れ</a></li>
+      <li><a href="#voice">お客様の声</a></li>
+    </ul>
+    <a href="https://lin.ee/Wce3sVU" class="nav-cta">ご予約</a>
+    <div class="hamburger" id="hamburger" onclick="openMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- スマホメニュー -->
+  <div class="nav-mobile-overlay" id="mobileOverlay" onclick="closeMenu()">
+    <nav class="nav-mobile-menu" onclick="event.stopPropagation()">
+      <button class="nav-mobile-close" onclick="closeMenu()">✕</button>
+      <a href="#about" onclick="closeMenu()">サロンについて</a>
+      <a href="#menu" onclick="closeMenu()">メニュー</a>
+      <a href="#flow" onclick="closeMenu()">ご来店の流れ</a>
+      <a href="#voice" onclick="closeMenu()">お客様の声</a>
+      <a href="https://lin.ee/Wce3sVU" class="nav-cta" onclick="closeMenu()">ご予約</a>
+    </nav>
+  </div>
+
+  <!-- ヒーロー -->
+  <div class="hero">
+    <p class="hero-eyebrow">Relaxation &amp; Chiropractic Care</p>
+    <h1>整体の知識で、<br>しっかりほぐす。</h1>
+    <p class="hero-sub">知識と経験を活かした施術で<br>あなたの体の不調に向き合います。</p>
+    <div class="hero-btns">
+      <a href="https://lin.ee/Wce3sVU" class="btn-dark">LINEで予約する</a>
+      <a href="#menu" class="btn-white">メニューを見る</a>
+    </div>
+    <div class="hero-badges">
+      <span class="badge">📋 完全予約制</span>
+    </div>
+  </div>
+
+  <!-- サロンについて -->
+  <section id="about">
+    <p class="section-eyebrow">About Us</p>
+    <p class="section-title">夫婦ふたりで営む、小さなサロン</p>
+    <p class="section-sub">心地よい時間と、丁寧な施術をお届けします。<br>自宅サロンだからこそ実現できる、アットホームな雰囲気と<span class="highlight">通いやすい料金設定</span>。お体の悩みを気軽に相談できる場所でありたいと思っています。</p>
+    <div class="about-card">
+      <div class="about-body">
+        <h3>整体師として培った技術を、もみほぐしに。</h3>
+        <p>院長は国家資格を持つ整体師。骨格・筋肉の知識をいかして、<span class="highlight">「ただ気持ちいいだけ」で終わらない</span>施術をお届けします。夫婦で営む小さなサロンです。</p>
+      </div>
+    </div>
+
+    <div class="profile-card">
+      <div class="profile-avatar">施術者</div>
+      <div class="profile-body">
+        <p class="profile-label">施術者プロフィール</p>
+        <p>接骨院で4年間勤務後、整体技術を取り入れたもみほぐし店で8年間勤務。店長として多くのお客様の施術に携わってきました。</p>
+        <p>肩こり、腰の疲れ、全身のだるさなど、お身体の状態に合わせて心地よくほぐしていきます。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- メニュー -->
+  <div id="menu">
+    <div class="inner">
+      <p class="section-eyebrow">Menu</p>
+      <p class="section-title">料金メニュー</p>
+      <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-bottom:32px;">
+        <p class="section-sub" style="margin-bottom:0;">すべて税込価格です。初回の方は施術前にカウンセリングを行います。</p>
+        <div class="hero-campaign" style="white-space:nowrap;">🎁 初回限定 全メニュー1,000円引き</div>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card">
+          <h3>もみほぐし</h3>
+          <div class="menu-row"><span class="time">30分</span><span class="price">¥3,000</span></div>
+          <div class="menu-row"><span class="time">60分</span><span class="price">¥4,800</span></div>
+          <div class="menu-row"><span class="time">90分</span><span class="price">¥6,500</span></div>
+        </div>
+        <div class="menu-card">
+          <h3>整体</h3>
+          <div class="menu-row"><span class="time">60分</span><span class="price">¥6,000</span></div>
+          <div class="menu-row"><span class="time">75分</span><span class="price">¥7,500</span></div>
+          <div class="menu-row"><span class="time">90分</span><span class="price">¥9,000</span></div>
+        </div>
+      </div>
+
+      <div class="combo-banner">
+        <p>🌟 整体＋もみほぐし セット（90分）</p>
+        <span>¥8,500</span>
+      </div>
+
+      <div class="menu-extra-grid">
+        <!-- セットコース -->
+        <div class="menu-card" style="border-color: #E8A020;">
+          <h3 style="border-color: #E8A020;">🌿 セットコース</h3>
+          <p style="font-size:13px; color:#6B5000; margin-bottom:14px; line-height:1.8;">もみほぐしにお好みのオプション30分をプラスできます。</p>
+          <div class="option-tags">
+            <span class="option-tag">足ツボ</span>
+            <span class="option-tag">ヘッド</span>
+            <span class="option-tag">ハンド</span>
+            <span class="option-tag">首リンパ</span>
+            <span class="option-tag">ストレッチ</span>
+          </div>
+          <div class="menu-row"><span class="time">もみほぐし30分＋選べる30分</span><span class="price">¥5,500</span></div>
+          <div class="menu-row"><span class="time">もみほぐし60分＋選べる30分</span><span class="price">¥8,500</span></div>
+          <div class="menu-row"><span class="time">もみほぐし60分＋選べる30分×2</span><span class="price">¥10,000</span></div>
+          <div class="menu-row"><span class="time">もみほぐし90分＋選べる30分</span><span class="price">¥10,000</span></div>
+        </div>
+
+        <!-- 女性限定オイルコース -->
+        <div class="menu-card" style="border-color: #E8A0B0;">
+          <h3 style="border-color: #E8A0B0; color:#7A2040;">🌸 女性限定オイルコース</h3>
+          <p style="font-size:13px; color:#6B5000; margin-bottom:14px; line-height:1.8;">女性スタッフが担当。アーモンドオイルを使ったやさしい施術で、心も体もほぐします。</p>
+          <div class="oil-badge">👩 女性スタッフ対応・女性のお客様限定</div>
+          <div class="menu-row"><span class="time">60分</span><span class="price">¥7,500</span></div>
+          <div class="menu-row"><span class="time">90分</span><span class="price">¥10,500</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ご来店の流れ -->
+  <section id="flow">
+    <p class="section-eyebrow">Flow</p>
+    <p class="section-title">ご来店の流れ</p>
+    <p class="section-sub">初めての方でも安心してお越しいただけます。</p>
+    <div class="flow-wrap">
+      <div class="flow-card">
+        <div class="flow-num">1</div>
+        <h4>ご予約</h4>
+        <p>電話またはWEBから</p>
+      </div>
+      <div class="flow-card">
+        <div class="flow-num">2</div>
+        <h4>ご来店</h4>
+        <p>カウンセリング</p>
+      </div>
+      <div class="flow-card">
+        <div class="flow-num">3</div>
+        <h4>施術</h4>
+        <p>丁寧にケア</p>
+      </div>
+      <div class="flow-card">
+        <div class="flow-num">4</div>
+        <h4>アフターケア</h4>
+        <p>ホームケアのご説明</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <div class="voice-section" id="voice">
+    <div class="inner">
+      <p class="section-eyebrow">FAQ</p>
+      <p class="section-title">よくある質問</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>初めてでも大丈夫ですか？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-a">はじめての方も大歓迎です。施術前にカウンセリングをしっかり行いますので、お体の状態やご要望をお気軽にお伝えください。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>もみほぐしと整体の違いは何ですか？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-a">もみほぐしは筋肉をほぐしてコリや疲れを和らげる施術です。整体は骨格・関節のゆがみを整えることでお体のバランスを改善します。どちらが合うかカウンセリングでご相談いただけます。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>予約なしで行っても大丈夫ですか？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-a">当店は完全予約制となっております。お電話またはWEB予約からご予約のうえお越しください。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>服装はどうすればよいですか？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-a">動きやすい服装でお越しいただければ問題ありません。お着替えのご用意もございます。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>妊娠中でも施術を受けられますか？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-a">妊娠中の方はお体の状態によりますので、事前にお電話でご相談ください。安全を最優先にご対応いたします。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            <span>支払い方法は何が使えますか？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-a">お支払いは現金のみとなっております。ご了承ください。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA・予約 -->
+  <div class="cta-section" id="reserve">
+    <h2>まずはお気軽にどうぞ</h2>
+    <p>初めての方もお気軽にご相談ください</p>
+<div class="cta-info">
+      <span class="cta-info-item">📞 045-000-0000</span>
+      <span class="cta-info-item">🕐 日曜 10:00〜15:00</span>
+      <span class="cta-info-item">📍 横浜駅 徒歩3分</span>
+    </div>
+    <a href="https://lin.ee/Wce3sVU" class="web-reserve" target="_blank">LINEから予約する →</a>
+  </div>
+
+  <!-- フッター -->
+  <footer>
+    <p>© 2026 整体師のもみほぐし 侍　All rights reserved.</p>
+  </footer>
+
+  <script>
+    function openMenu() {
+      document.getElementById('mobileOverlay').classList.add('open');
+    }
+    function closeMenu() {
+      document.getElementById('mobileOverlay').classList.remove('open');
+    }
+    function toggleFaq(btn) {
+      btn.parentElement.classList.toggle('open');
+    }
+  </script>
+
+</body>
+</html>
